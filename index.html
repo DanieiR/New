@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JPG to WebP Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JPG to WebP Converter</h1>
+        <p class="subtitle">Convert your JPG/JPEG images to WebP format instantly</p>
+
+        <div class="upload-section">
+            <input type="file" id="fileInput" accept="image/jpeg,image/jpg" multiple>
+            <label for="fileInput" class="upload-label">
+                <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+                <span>Click to upload JPG images or drag and drop</span>
+            </label>
+        </div>
+
+        <div class="quality-control">
+            <label for="quality">Quality: <span id="qualityValue">85</span>%</label>
+            <input type="range" id="quality" min="1" max="100" value="85">
+        </div>
+
+        <div id="imageList" class="image-list"></div>
+
+        <div id="convertBtn" class="convert-btn-container" style="display: none;">
+            <button id="convertButton" class="convert-btn">Convert to WebP</button>
+        </div>
+
+        <div id="results" class="results"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
